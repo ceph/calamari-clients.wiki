@@ -2,4 +2,4 @@ Welcome to the calamari-clients wiki!
 
 ### Build Instructions for
 
-[Fedora](Fedora-Build-Instructions) [Debian Wheezy](#) [Ubuntu Precise](#)
+[Fedora](https://github.com/ceph/calamari-clients/wiki/Feodra-Build-Instructions) [Debian Wheezy](https://github.com/ceph/calamari-clients/wiki/Wheezy-Build-Instructions) [Ubuntu Precise](https://github.com/ceph/calamari-clients/wiki/Precise-Build-Instructions) [OSX](https://github.com/ceph/calamari-clients/wiki/OSX-Build-Instructions)
