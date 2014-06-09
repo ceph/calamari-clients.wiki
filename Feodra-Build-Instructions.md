@@ -1,1 +1,2 @@
-Place holder
+1. `yum install nodejs`
+2. `yum install npm`
