@@ -1,5 +1,5 @@
 Welcome to the calamari-clients wiki!
 
-Installation Instructions for
+### Build Instructions for
 
-[Fedora](#) [Debian Wheezy](#) [Ubuntu Precise](#)
+[Fedora](Fedora-Build-Instructions) [Debian Wheezy](#) [Ubuntu Precise](#)
