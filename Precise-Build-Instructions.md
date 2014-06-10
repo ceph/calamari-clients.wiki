@@ -11,7 +11,7 @@
       - devscripts
 ```
   e.g.
-  `apt-get install ruby rubygems python-software-properties g++ make git debhelper build-essentials devscripts`
+  `apt-get install ruby rubygems python-software-properties g++ make git debhelper build-essential devscripts`
 
 1. Install node js from PPA
  1. `apt-add-repository http://ppa.launchpad.net/chris-lea/node.js/ubuntu`
