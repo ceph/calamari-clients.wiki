@@ -1,7 +1,7 @@
 ##Building Calamari Clients on OSX
 
 1. install Xcode via the app store
-1. install cli-tools via Xcode's preferences)
+1. install Command Line Tools via Xcode's preferences/downloads
 1. install [homebrew](http://brew.sh/)
 1. Make sure brew is installed correctly using `brew doctor`. You will probably have to add /usr/local/bin to your shell PATH.
 1. `brew install git node` to install nodejs and git
