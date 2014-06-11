@@ -6,3 +6,4 @@
 4. `yum install ruby`
 5. `gem install compass`
 6. `yum install make`
+7. `yum install git`
