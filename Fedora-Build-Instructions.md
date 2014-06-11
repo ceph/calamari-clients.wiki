@@ -3,3 +3,4 @@
 1. `yum install nodejs`
 2. `yum install npm`
 3. `npm install -g grunt-cli`
+4. `yum install ruby`
