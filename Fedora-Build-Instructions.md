@@ -5,4 +5,4 @@
 3. `npm install -g grunt-cli`
 4. `yum install ruby`
 5. `gem install compass`
-
+6. `yum install make`
