@@ -10,4 +10,4 @@
 1. I use homebrew's version of ruby and gem because Apple ships an older one which may have an old version of compass. `gem install compass` to find out how old it is.
 1. checkout the code `git clone git@github.com:ceph/calamari-clients.git`
 1. `cd calamari-clients`
-1. `make build-ui`
+1. `make build-real`
