@@ -8,4 +8,6 @@
 6.  cd into `calamari-clients` folder
 7.  to build: `make build-real` 
 
+Upon successful build you will have dist folders in admin/login/dashboard/manage folders and you have to use them in your webapp/content folder of calamari. 
+
 
