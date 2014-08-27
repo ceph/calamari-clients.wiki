@@ -1,6 +1,7 @@
 1. Install the following dependencies using either aptitude to apt-get
 ```
       - ruby1.9.1
+      - ruby1.9.1-dev
       - python-software-properties
       - g++
       - make
@@ -10,7 +11,7 @@
       - devscripts
 ```
   e.g.
-  `apt-get install ruby1.9.1 python-software-properties g++ make git debhelper build-essential devscripts`
+  `apt-get install ruby1.9.1 ruby1.9.1-dev python-software-properties g++ make git debhelper build-essential devscripts`
 
 1. Install node js from PPA
  1. `apt-add-repository http://ppa.launchpad.net/chris-lea/node.js/ubuntu`
