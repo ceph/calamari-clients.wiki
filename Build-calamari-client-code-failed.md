@@ -157,33 +157,65 @@ P.S.
 
 The error message from the log:
 
+
 45080 verbose about to build /temp/calamari-repo/calamari-clients/manage/node_modules/grunt-contrib-imagemin
-45081 verbose unlock done using /root/.npm/_locks/grunt-contrib-imagemin-2c1e12b587f024ea.lock for /temp/calamari-repo/calamari-clients/manage/node_modules/grunt-contrib-imagemin
+
+45081 verbose unlock done using /root/.npm/_locks/grunt-contrib-imagemin-2c1e12b587f024ea.lock for /temp/calamari-
+repo/calamari-clients/manage/node_modules/grunt-contrib-imagemin
+
 45082 verbose stack Error: gifsicle@0.1.7 postinstall: `node index.js`
+
 45082 verbose stack Exit status 1
-45082 verbose stack     at EventEmitter.<anonymous> (/usr/local/lib/node_modules/npm/lib/utils/lifecycle.js:213:16)
+
+45082 verbose stack     at EventEmitter.<anonymous> (/usr/local/lib/node_modules/npm/lib/utils
+/lifecycle.js:213:16)
+
 45082 verbose stack     at EventEmitter.emit (events.js:110:17)
+
 45082 verbose stack     at ChildProcess.<anonymous> (/usr/local/lib/node_modules/npm/lib/utils/spawn.js:24:14)
+
 45082 verbose stack     at ChildProcess.emit (events.js:110:17)
+
 45082 verbose stack     at maybeClose (child_process.js:1015:16)
+
 45082 verbose stack     at Process.ChildProcess._handle.onexit (child_process.js:1087:5)
+
 45083 verbose pkgid gifsicle@0.1.7
+
 45084 verbose cwd /temp/calamari-repo/calamari-clients/manage
+
 45085 error Linux 2.6.32-504.30.3.el6.x86_64
+
 45086 error argv "/usr/local/bin/node" "/usr/local/bin/npm" "install" "--loglevel" "warn"
+
 45087 error node v0.12.7
+
 45088 error npm  v2.11.3
+
 45089 error code ELIFECYCLE
+
 45090 error gifsicle@0.1.7 postinstall: `node index.js`
+
 45090 error Exit status 1
+
 45091 error Failed at the gifsicle@0.1.7 postinstall script 'node index.js'.
+
 45091 error This is most likely a problem with the gifsicle package,
+
 45091 error not with npm itself.
+
 45091 error Tell the author that this fails on your system:
+
 45091 error     node index.js
+
 45091 error You can get their info via:
+
 45091 error     npm owner ls gifsicle
+
 45091 error There is likely additional logging output above.
+
 45092 verbose exit [ 1, true ]
+
 45093 verbose unbuild node_modules/grunt-contrib-imagemin/node_modules/gifsicle
+
 
